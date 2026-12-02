@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+    --color-bg: #EFEFEF;
+    --color-fg-title: #3E6B27;
+    --color-fg: #101010;
+}
+
+body{
+    color : var(--color-fg);
+}

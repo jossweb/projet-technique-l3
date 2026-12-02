@@ -1,0 +1,11 @@
+{
+    "name": "projet-technique",
+    "private": true,
+    "scripts": {
+        "dev": "concurrently -n backend,frontend -c blue,green \"cd backend && uv run uvicorn --app-dir src app.main:app --reload --port 8000\" \"cd app && bun run dev\"",
+        "setup": "bun run setup.mjs"
+    },
+    "devDependencies": {
+        "concurrently": "^10.1.0"
+    }
+}
